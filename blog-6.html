@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Journey to Becoming a Java Full Stack Developer — Swapna Borse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:hsl(220,15%,7%);--card:hsl(220,12%,13%);--card2:hsl(220,13%,10%);--border:hsl(220,10%,20%);--border-l:hsl(220,10%,26%);--accent:hsl(38,95%,62%);--accent-dim:hsla(38,95%,62%,0.13);--text:hsl(220,20%,92%);--muted:hsl(220,10%,62%);--dim:hsl(220,8%,42%);--green:hsl(160,70%,50%);--blue:hsl(210,90%,65%);--ff:'DM Sans',sans-serif;--mono:'DM Mono',monospace;--display:'Syne',sans-serif;}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}body{background:var(--bg);font-family:var(--ff);color:var(--text);min-height:100vh;}
+    .topbar{position:sticky;top:0;z-index:100;background:hsla(220,15%,7%,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;gap:16px;}
+    .back-btn{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;font-family:var(--mono);text-decoration:none;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--card2);transition:all .18s;}
+    .back-btn:hover{color:var(--accent);border-color:var(--border-l);}
+    .back-btn svg{width:14px;height:14px;}
+    .topbar-title{color:var(--dim);font-size:12px;font-family:var(--mono);}
+    .hero{width:100%;height:320px;overflow:hidden;}
+    .hero svg{width:100%;height:100%;display:block;}
+    .wrapper{max-width:780px;margin:0 auto;padding:0 24px 80px;}
+    .tag{display:inline-block;font-size:11px;font-family:var(--mono);background:var(--accent-dim);color:var(--accent);border:1px solid hsla(38,95%,62%,.28);padding:4px 14px;border-radius:99px;text-transform:uppercase;letter-spacing:1.2px;margin-top:40px;margin-bottom:16px;}
+    h1.post-title{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;line-height:1.2;letter-spacing:-0.5px;margin-bottom:20px;}
+    .meta{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;font-family:var(--mono);color:var(--dim);border-bottom:1px solid var(--border);padding-bottom:24px;margin-bottom:36px;}
+    .meta .badge{background:hsla(210,90%,60%,.1);color:var(--blue);border:1px solid hsla(210,90%,60%,.25);padding:2px 10px;border-radius:99px;}
+    .content h2{font-family:var(--display);font-size:1.35rem;font-weight:700;color:var(--accent);margin:38px 0 12px;padding-left:14px;border-left:3px solid var(--accent);}
+    .content h3{font-size:1rem;font-weight:600;color:var(--blue);margin:22px 0 8px;}
+    .content p{font-size:15px;line-height:1.85;color:var(--muted);margin-bottom:16px;}
+    .content ul{margin:10px 0 20px;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;}
+    .content li{font-size:14px;color:var(--muted);line-height:1.7;padding-left:20px;position:relative;}
+    .content li::before{content:'▸';position:absolute;left:0;color:var(--accent);font-size:10px;top:5px;}
+    .code-block{background:var(--bg);border:1px solid var(--border-l);border-left:3px solid var(--green);border-radius:8px;padding:18px 20px;margin:18px 0;overflow-x:auto;}
+    .code-block code{font-family:var(--mono);font-size:12px;color:hsl(195,80%,72%);line-height:1.9;white-space:pre;}
+    .tip{background:hsla(160,70%,50%,.06);border:1px solid hsla(160,70%,50%,.2);border-radius:8px;padding:16px 20px;margin:22px 0;}
+    .tip p{color:hsl(160,60%,68%);margin:0;font-size:14px;}
+    .tip strong{color:hsl(160,70%,56%);}
+    .highlight-box{background:var(--card2);border:1px solid var(--border-l);border-radius:12px;padding:20px 24px;margin:24px 0;}
+    .highlight-box .num{font-family:var(--display);font-size:2.5rem;font-weight:800;color:var(--accent);line-height:1;}
+    .highlight-box p{color:var(--muted);font-size:13px;margin:4px 0 0;}
+    .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin:20px 0;}
+    .post-footer{margin-top:60px;padding-top:32px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+    .post-footer a{color:var(--accent);font-size:13px;font-family:var(--mono);text-decoration:none;padding:8px 16px;border:1px solid hsla(38,95%,62%,.28);border-radius:8px;background:var(--accent-dim);transition:all .18s;}
+    .post-footer a:hover{background:hsla(38,95%,62%,.22);}
+    @media(max-width:600px){.hero{height:200px;}.wrapper{padding:0 16px 60px;}h1.post-title{font-size:1.4rem;}.stats-grid{grid-template-columns:1fr 1fr;}}
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="back-btn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Back to Portfolio
+  </a>
+  <span class="topbar-title">Blog · Personal Journey</span>
+</div>
+
+<div class="hero">
+  <svg viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="h6" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a1a0a"/><stop offset="100%" stop-color="#0a0e1a"/></linearGradient>
+      <radialGradient id="rg6" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f97316" stop-opacity="0.12"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+    </defs>
+    <rect width="1200" height="320" fill="url(#h6)"/>
+    <ellipse cx="600" cy="160" rx="500" ry="180" fill="url(#rg6)"/>
+    <path d="M80,260 Q250,120 460,150 Q670,178 900,70 Q1060,0 1140,100" stroke="#f97316" stroke-width="3" fill="none" stroke-dasharray="10,5" opacity="0.5"/>
+    <g transform="translate(72,242)"><circle cx="0" cy="0" r="12" fill="#0f172a" stroke="#f97316" stroke-width="2.5"/><text x="-26" y="26" font-family="monospace" font-size="10" fill="#64748b">Hello World</text></g>
+    <g transform="translate(460,150)"><circle cx="0" cy="0" r="12" fill="#0f172a" stroke="#10b981" stroke-width="2.5"/><text x="-30" y="26" font-family="monospace" font-size="10" fill="#64748b">Spring Boot</text></g>
+    <g transform="translate(900,70)"><circle cx="0" cy="0" r="12" fill="#0f172a" stroke="#3b82f6" stroke-width="2.5"/><text x="-28" y="26" font-family="monospace" font-size="10" fill="#64748b">React+APIs</text></g>
+    <g transform="translate(1138,100)"><circle cx="0" cy="0" r="18" fill="#f97316" stroke="#fbbf24" stroke-width="3"/><text x="-6" y="6" font-family="monospace" font-size="16" fill="white">★</text><text x="-24" y="30" font-family="monospace" font-size="10" fill="#fbbf24">Hired!</text></g>
+    <g transform="translate(160,170)"><rect x="0" y="0" width="200" height="58" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/><text x="16" y="24" font-family="monospace" font-size="12" fill="#fbbf24">First Job ✓</text><text x="16" y="42" font-family="monospace" font-size="10" fill="#10b981">Java Developer</text></g>
+    <g transform="translate(540,160)"><rect x="0" y="0" width="210" height="58" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/><text x="16" y="24" font-family="monospace" font-size="12" fill="#3b82f6">Open Source ✓</text><text x="16" y="42" font-family="monospace" font-size="10" fill="#10b981">5 Projects Live</text></g>
+    <g transform="translate(850,160)"><rect x="0" y="0" width="200" height="58" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/><text x="16" y="24" font-family="monospace" font-size="12" fill="#f97316">Product Co. ✓</text><text x="16" y="42" font-family="monospace" font-size="10" fill="#10b981">Full Stack Dev</text></g>
+  </svg>
+</div>
+
+<div class="wrapper">
+  <span class="tag">Story · Personal</span>
+  <h1 class="post-title">My Journey to Becoming a Java Full Stack Developer</h1>
+  <div class="meta">
+    <span>Jun 1, 2024</span>
+    <span>11 min read</span>
+    <span class="badge">Personal Story</span>
+  </div>
+
+  <div class="content">
+    <p>Everyone's journey looks different. Mine was messy, non-linear, and full of moments where I genuinely considered quitting. Here's the unfiltered story — the real one, not the polished LinkedIn version.</p>
+
+    <div class="stats-grid">
+      <div class="highlight-box"><div class="num">18</div><p>Months from zero to employed</p></div>
+      <div class="highlight-box"><div class="num">87</div><p>Companies applied to</p></div>
+      <div class="highlight-box"><div class="num">5</div><p>Live projects on GitHub</p></div>
+      <div class="highlight-box"><div class="num">1</div><p>Offer that changed everything</p></div>
+    </div>
+
+    <h2>Where I Started</h2>
+
+<p>I started my journey with absolutely zero knowledge of Java or software development. At the beginning, even basic programming concepts felt difficult and confusing. I had no technical background, no roadmap, and no idea how the software industry actually worked.</p>
+
+<p>Instead of giving up, I decided to learn step by step. I spent months practicing Java fundamentals daily — classes, objects, collections, exception handling, OOP concepts, and Java 8 features. Slowly, concepts that once looked impossible started making sense.</p>
+
+<p>After building a strong Java foundation, I moved into Spring Boot, REST APIs, MySQL, React, and full stack development. I built projects, fixed hundreds of bugs, learned from mistakes, and improved continuously through hands-on practice.</p>
+
+<p>Today, I am a skilled Java Full Stack Developer with experience building real-world applications using Java, Spring Boot, React, MySQL, REST APIs, JWT Authentication, and modern development tools.</p>
+
+<p>I am currently looking for an opportunity to start my professional career as a Software Developer and contribute my skills to a growing team where I can continue learning and building impactful applications.</p>
+</div>
+
+</body>
+</html>

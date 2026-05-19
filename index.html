@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/Screenshot 2026-05-17 163234.png" alt="Swapna Borse" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Swapna Borse">Swapna Borse</h1>
+          <p class="title">Java Full Stack Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:borseswapna2203@gmail.com" class="contact-link">borseswapna2203@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+919665197907" class="contact-link">+91 9665197907</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2003-08-22">Aug 22, 2003</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Pune, Maharashtra</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Projects</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Aspiring Java Software Developer with experience in JDBC, Java Servlets, Hibernate, Microservices and Spring
+            Core. Proficient in backend development, database integration, and optimizing application performance. Skilled
+            in developing both Spring and Hibernate programs using Maven or Gradle for efficient dependency management.
+            Exploring Groovy for Gradle scripting to enhance build automation. Developing scalable and effective software
+            solutions by studying and utilizing new technologies.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/Backend.png" alt="design icon" width="90">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend Development</h4>
+                <p class="service-item-text">
+                  Build secure and scalable backend applications using Java and Spring Boot.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/rest.png" alt="Web development icon" width="90">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">REST API Development</h4>
+                <p class="service-item-text">
+                  Design and develop RESTful APIs for web and mobile applications.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/sql.png" alt="mobile app icon" width="90">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Database Management</h4>
+                <p class="service-item-text">
+                  Work with MySQL and PostgreSQL for efficient data storage and management.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/web.png" alt="camera icon" width="90">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Development</h4>
+                <p class="service-item-text">
+                  Create responsive full stack applications using Java, Spring Boot, HTML, CSS, JavaScript, and React.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Coding Platform</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <a href="https://www.hackerrank.com/profile/borseswapna2203">
+                <img src="./assets/images/hackerrank.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://leetcode.com/u/SwapnaJBorse/">
+                <img src="./assets/images/LeetCode_Sharing.png" alt="client logo" height="150" width="180">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.geeksforgeeks.org/profile/borseswapna2203?tab=activity">
+                <img src="./assets/images/geek.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.codechef.com/users/swapna_2203">
+                <img src="./assets/images/codechef.png" alt="client logo">
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">BTech in CSE - Sandip University, Nashik</h4>
+              <span>2022 — 2025</span>
+              <p class="timeline-text">
+                Pursuing B.Tech in Computer Science Engineering with skills in Java, Web Development, SQL, and Spring Boot.
+                Worked on academic and personal projects to improve programming and problem-solving skills.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Diploma in CS - Guru Gobind Singh Polytechnic, Nashik</h4>
+              <span>2019 — 2022</span>
+              <p class="timeline-text">
+                Completed Polytechnic with knowledge of programming, web development, and computer fundamentals.
+                Developed technical and problem-solving skills through academic projects and practical learning.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Shree Chhatrapati Shivaji Vidyalaya, Nashik</h4>
+              <span>2018 — 2019</span>
+              <p class="timeline-text">
+                Completed schooling from Shree Chhatrapati Shivaji Vidyalaya with a strong academic foundation and
+                active participation in learning activities.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Internship Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">HummingByte Pvt. Ltd.</h4>
+              <span>2024 — 2025</span>
+              <p class="timeline-text">
+                • Worked on frontend web development using HTML, CSS, and JavaScript to build responsive and user-friendly web pages.
+                <br><br>
+                • Assisted in developing dynamic website components and improving UI design for better user experience.
+                <br><br>
+                • Learned backend development concepts using Java and Spring Boot for creating scalable web applications.
+                <br><br>
+                • Collaborated with team members on real-time projects, debugging issues, and implementing new features.
+                <br><br>
+                • Gained hands-on experience with APIs, database integration, and version control tools like Git and GitHub.
+                <br><br>
+                • Improved problem-solving, teamwork, and software development skills through practical industry exposure.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Java</h5>
+                <data value="80">96%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 96%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Spring Boot</h5>
+                <data value="70">93%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 93%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Web Development</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">MySQL</h5>
+                <data value="50">89%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 89%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">REST API</h5>
+                <data value="50">85%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #PORTFOLIO / PROJECTS
+      -->
+
+      <article class="portfolio" data-page="projects">
+
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Java Projects</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Web Development</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Full Stack Projects</button>
+            </li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>Select category</div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Java Projects</button></li>
+              <li class="select-item"><button data-select-item>Web Development</button></li>
+              <li class="select-item"><button data-select-item>Full Stack Projects</button></li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="java projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/java 1.png" alt="AI Based Fake Review Detection System" loading="lazy">
+                </figure>
+                <h3 class="project-title">AI Based Fake Review Detection System</h3>
+                <p class="project-category">Java Projects</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="java projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/java 2.png" alt="Smart Resume Analyzer" loading="lazy">
+                </figure>
+                <h3 class="project-title">Smart Resume Analyzer</h3>
+                <p class="project-category">Java Projects</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="java projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/java 3.png" alt="Face Recognition Attendance System" loading="lazy">
+                </figure>
+                <h3 class="project-title">Face Recognition Attendance System</h3>
+                <p class="project-category">Java Projects</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="java projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/java 4.png" alt="AI Chatbot Coding Assistant" loading="lazy">
+                </figure>
+                <h3 class="project-title">AI Chatbot Coding Assistant</h3>
+                <p class="project-category">Java Projects</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/web 1.png" alt="Real Time Weather and Disaster Alert" loading="lazy">
+                </figure>
+                <h3 class="project-title">Real Time Weather & Disaster Alert</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/web 2.png" alt="AI Image Generator Website" loading="lazy">
+                </figure>
+                <h3 class="project-title">AI Image Generator Website</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/web 3.png" alt="Live Code Editor for Students" loading="lazy">
+                </figure>
+                <h3 class="project-title">Live Code Editor for Students</h3>
+                <p class="project-category">Web Development</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="full stack projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/full stack 1.png" alt="Smart Job Portal with Resume Matching" loading="lazy">
+                </figure>
+                <h3 class="project-title">Smart Job Portal with Resume Matching</h3>
+                <p class="project-category">Full Stack Projects</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="full stack projects">
+              <a href="#">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/full stack 2.png" alt="Doctor Appointment and Medicine Reminder System" loading="lazy">
+                </figure>
+                <h3 class="project-title">Doctor Appointment & Medicine Reminder System</h3>
+                <p class="project-category">Full Stack Projects</p>
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #BLOG
+        - Each blog card uses a direct <a href="blog-N.html"> anchor tag.
+        - Clicking opens the full blog page — no modal, no JavaScript needed.
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <!-- BLOG 1 -->
+            <li class="blog-post-item">
+              <a href="blog-1.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg1)"/>
+                    <g stroke="#1e3a5f" stroke-width="1" fill="none" opacity="0.4">
+                      <path d="M0,60 h60 v30 h80 v-30 h60"/><path d="M0,120 h40 v-20 h100 v20 h40"/>
+                      <path d="M300,0 v60 h40 v80 h-40 v60"/>
+                      <circle cx="140" cy="60" r="4" fill="#f97316" stroke="none"/>
+                      <circle cx="140" cy="120" r="4" fill="#3b82f6" stroke="none"/>
+                      <circle cx="300" cy="60" r="4" fill="#10b981" stroke="none"/>
+                    </g>
+                    <g transform="translate(20,20)">
+                      <rect x="0" y="0" width="90" height="55" rx="8" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
+                      <text x="10" y="18" font-family="monospace" font-size="8" fill="#f97316">Task Manager</text>
+                      <text x="10" y="30" font-family="monospace" font-size="7" fill="#64748b">Spring Boot</text>
+                      <text x="10" y="42" font-family="monospace" font-size="7" fill="#10b981">✓ Running</text>
+                    </g>
+                    <g transform="translate(165,60)">
+                      <rect x="0" y="0" width="90" height="55" rx="8" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+                      <text x="10" y="18" font-family="monospace" font-size="8" fill="#3b82f6">React App</text>
+                      <text x="10" y="30" font-family="monospace" font-size="7" fill="#64748b">Frontend</text>
+                      <text x="10" y="42" font-family="monospace" font-size="7" fill="#10b981">✓ Port 3000</text>
+                    </g>
+                    <g transform="translate(295,15)">
+                      <rect x="0" y="0" width="90" height="55" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+                      <text x="10" y="18" font-family="monospace" font-size="8" fill="#10b981">MySQL DB</text>
+                      <text x="10" y="30" font-family="monospace" font-size="7" fill="#64748b">Connected</text>
+                      <text x="10" y="42" font-family="monospace" font-size="7" fill="#fbbf24">↑ 3 tables</text>
+                    </g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">Top 5 Real-Time Java Full Stack</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f97316">Projects for Beginners</text>
+                    <circle cx="378" cy="158" r="5" fill="#10b981"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Projects</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-03-15">Mar 15, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Top 5 Real-Time Java Full Stack Projects for Beginners</h3>
+                  <p class="blog-text">Kickstart your developer journey with hands-on projects covering Spring Boot, React, and MySQL from day one.</p>
+                </div>
+
+              </a>
+            </li>
+
+            <!-- BLOG 2 -->
+            <li class="blog-post-item">
+              <a href="blog-2.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0c1445"/><stop offset="100%" stop-color="#0a2463"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg2)"/>
+                    <rect x="30" y="20" width="340" height="110" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/>
+                    <rect x="30" y="20" width="340" height="22" rx="10" fill="#1e293b"/>
+                    <rect x="30" y="31" width="340" height="11" fill="#1e293b"/>
+                    <circle cx="50" cy="31" r="5" fill="#e53e3e" opacity="0.8"/>
+                    <circle cx="65" cy="31" r="5" fill="#fbbf24" opacity="0.8"/>
+                    <circle cx="80" cy="31" r="5" fill="#10b981" opacity="0.8"/>
+                    <rect x="100" y="24" width="160" height="12" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+                    <text x="118" y="33" font-family="monospace" font-size="7" fill="#64748b">job-portal.com/jobs</text>
+                    <g transform="translate(40,50)">
+                      <rect x="0" y="0" width="320" height="26" rx="4" fill="#1e293b"/>
+                      <text x="10" y="11" font-family="monospace" font-size="7.5" fill="#e2e8f0">Java Developer — ₹12 LPA  •  Bangalore</text>
+                      <text x="10" y="22" font-family="monospace" font-size="6.5" fill="#64748b">Spring Boot • React • Full-time</text>
+                      <rect x="272" y="5" width="40" height="14" rx="7" fill="#f97316"/>
+                      <text x="280" y="15" font-family="monospace" font-size="7" fill="white">Apply</text>
+                    </g>
+                    <g transform="translate(40,82)">
+                      <rect x="0" y="0" width="320" height="26" rx="4" fill="#1e293b"/>
+                      <text x="10" y="11" font-family="monospace" font-size="7.5" fill="#e2e8f0">React Engineer — ₹10 LPA  •  Remote</text>
+                      <text x="10" y="22" font-family="monospace" font-size="6.5" fill="#64748b">React + JWT • Full-time</text>
+                      <rect x="272" y="5" width="40" height="14" rx="7" fill="#3b82f6"/>
+                      <text x="280" y="15" font-family="monospace" font-size="7" fill="white">Apply</text>
+                    </g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">How I Built a Smart Job Portal</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#3b82f6">using Spring Boot &amp; React</text>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Case Study</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-04-02">Apr 2, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">How I Built a Smart Job Portal using Spring Boot & React</h3>
+                  <p class="blog-text">A complete walkthrough of building a production-grade job portal with auth, search filters, and email notifications.</p>
+                </div>
+
+              </a>
+            </li>
+
+            <!-- BLOG 3 -->
+            <li class="blog-post-item">
+              <a href="blog-3.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0f1a0f"/><stop offset="100%" stop-color="#0a1628"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg3)"/>
+                    <g transform="translate(16,14)">
+                      <text x="0" y="14" font-family="monospace" font-size="8" fill="#64748b">Skill Level</text>
+                      <text x="0" y="34" font-family="monospace" font-size="8" fill="#e2e8f0">Java</text>
+                      <rect x="55" y="25" width="150" height="10" rx="5" fill="#1e293b"/>
+                      <rect x="55" y="25" width="140" height="10" rx="5" fill="#f97316" opacity="0.85"/>
+                      <text x="212" y="34" font-family="monospace" font-size="7" fill="#f97316">93%</text>
+                      <text x="0" y="56" font-family="monospace" font-size="8" fill="#e2e8f0">Spring</text>
+                      <rect x="55" y="47" width="150" height="10" rx="5" fill="#1e293b"/>
+                      <rect x="55" y="47" width="124" height="10" rx="5" fill="#10b981" opacity="0.85"/>
+                      <text x="212" y="56" font-family="monospace" font-size="7" fill="#10b981">83%</text>
+                      <text x="0" y="78" font-family="monospace" font-size="8" fill="#e2e8f0">React</text>
+                      <rect x="55" y="69" width="150" height="10" rx="5" fill="#1e293b"/>
+                      <rect x="55" y="69" width="112" height="10" rx="5" fill="#3b82f6" opacity="0.85"/>
+                      <text x="212" y="78" font-family="monospace" font-size="7" fill="#3b82f6">75%</text>
+                      <text x="0" y="100" font-family="monospace" font-size="8" fill="#e2e8f0">SQL</text>
+                      <rect x="55" y="91" width="150" height="10" rx="5" fill="#1e293b"/>
+                      <rect x="55" y="91" width="120" height="10" rx="5" fill="#fbbf24" opacity="0.85"/>
+                      <text x="212" y="100" font-family="monospace" font-size="7" fill="#fbbf24">80%</text>
+                    </g>
+                    <g transform="translate(240,14)">
+                      <rect x="0" y="0" width="70" height="20" rx="10" fill="rgba(249,115,22,0.15)" stroke="#f97316" stroke-width="1"/>
+                      <text x="10" y="14" font-family="monospace" font-size="8" fill="#f97316">REST APIs</text>
+                      <rect x="80" y="0" width="62" height="20" rx="10" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="1"/>
+                      <text x="90" y="14" font-family="monospace" font-size="8" fill="#3b82f6">Docker</text>
+                      <rect x="0" y="28" width="72" height="20" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1"/>
+                      <text x="8" y="42" font-family="monospace" font-size="8" fill="#10b981">Hibernate</text>
+                      <rect x="80" y="28" width="62" height="20" rx="10" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="1"/>
+                      <text x="95" y="42" font-family="monospace" font-size="8" fill="#fbbf24">Git</text>
+                      <rect x="0" y="56" width="68" height="20" rx="10" fill="rgba(229,62,62,0.15)" stroke="#e53e3e" stroke-width="1"/>
+                      <text x="10" y="70" font-family="monospace" font-size="8" fill="#e53e3e">JPA/ORM</text>
+                      <rect x="80" y="56" width="62" height="20" rx="10" fill="rgba(168,85,247,0.15)" stroke="#a855f7" stroke-width="1"/>
+                      <text x="89" y="70" font-family="monospace" font-size="8" fill="#a855f7">Maven</text>
+                    </g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">Essential Skills Every Java</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#10b981">Full Stack Developer Should Learn</text>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Roadmap</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-04-18">Apr 18, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Essential Skills Every Java Full Stack Developer Should Learn</h3>
+                  <p class="blog-text">A structured roadmap from Java core to microservices — everything you need to become hireable in 2024.</p>
+                </div>
+
+              </a>
+            </li>
+
+            <!-- BLOG 4 -->
+            <li class="blog-post-item">
+              <a href="blog-4.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0a1628"/><stop offset="100%" stop-color="#1a0a28"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg4)"/>
+                    <g transform="translate(20,15)">
+                      <path d="M70,0 L140,24 L140,84 Q140,132 70,156 Q0,132 0,84 L0,24 Z" fill="rgba(249,115,22,0.1)" stroke="#f97316" stroke-width="1.5"/>
+                      <text x="46" y="82" font-family="monospace" font-size="26" fill="#f97316">🔐</text>
+                      <text x="24" y="106" font-family="monospace" font-size="8" fill="#fbbf24">JWT Secured</text>
+                    </g>
+                    <g transform="translate(175,15)">
+                      <rect x="0" y="0" width="210" height="120" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+                      <text x="12" y="20" font-family="monospace" font-size="7.5" fill="#e53e3e">eyJhbGciOiJIUzI1NiJ9.</text>
+                      <text x="12" y="34" font-family="monospace" font-size="7.5" fill="#fbbf24">eyJzdWIiOiJ1c2VyMTIz</text>
+                      <text x="12" y="48" font-family="monospace" font-size="7.5" fill="#10b981">InJvbGUiOiJBRE1JTiJ9.</text>
+                      <text x="12" y="62" font-family="monospace" font-size="7.5" fill="#a855f7">SflKxwRJSMeKKF2QT4fw</text>
+                      <line x1="0" y1="72" x2="210" y2="72" stroke="#1e293b" stroke-width="1"/>
+                      <text x="12" y="86" font-family="monospace" font-size="7" fill="#64748b">sub: user123</text>
+                      <text x="12" y="98" font-family="monospace" font-size="7" fill="#64748b">role: ADMIN</text>
+                      <rect x="130" y="80" width="66" height="16" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1"/>
+                      <text x="142" y="91" font-family="monospace" font-size="7" fill="#10b981">✓ Valid</text>
+                    </g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">Building Secure REST APIs using</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#a855f7">Spring Boot and JWT</text>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Security</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-05-05">May 5, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Building Secure REST APIs using Spring Boot and JWT</h3>
+                  <p class="blog-text">Implement JWT authentication, role-based access control, and secure endpoint protection in Spring Boot.</p>
+                </div>
+
+              </a>
+            </li>
+
+            <!-- BLOG 5 -->
+            <li class="blog-post-item">
+              <a href="blog-5.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0f1520"/><stop offset="100%" stop-color="#1a1530"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg5)"/>
+                    <g transform="translate(14,12)">
+                      <g transform="translate(0,0)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(249,115,22,0.15)" stroke="#f97316" stroke-width="1.5"/><text x="14" y="28" font-family="monospace" font-size="8" fill="#f97316">Java</text><text x="10" y="40" font-family="monospace" font-size="7" fill="#64748b">v21 LTS</text></g>
+                      <g transform="translate(62,0)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/><text x="6" y="28" font-family="monospace" font-size="8" fill="#10b981">Spring</text><text x="10" y="40" font-family="monospace" font-size="7" fill="#64748b">Boot 3</text></g>
+                      <g transform="translate(124,0)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="1.5"/><text x="10" y="28" font-family="monospace" font-size="8" fill="#3b82f6">React</text><text x="12" y="40" font-family="monospace" font-size="7" fill="#64748b">v18</text></g>
+                      <g transform="translate(186,0)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(229,62,62,0.15)" stroke="#e53e3e" stroke-width="1.5"/><text x="14" y="28" font-family="monospace" font-size="8" fill="#e53e3e">SQL</text><text x="8" y="40" font-family="monospace" font-size="7" fill="#64748b">MySQL</text></g>
+                      <g transform="translate(31,54)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="1.5"/><text x="8" y="28" font-family="monospace" font-size="8" fill="#fbbf24">Maven</text><text x="10" y="40" font-family="monospace" font-size="7" fill="#64748b">Build</text></g>
+                      <g transform="translate(93,54)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(168,85,247,0.15)" stroke="#a855f7" stroke-width="1.5"/><text x="14" y="28" font-family="monospace" font-size="8" fill="#a855f7">Git</text><text x="6" y="40" font-family="monospace" font-size="7" fill="#64748b">GitHub</text></g>
+                      <g transform="translate(155,54)"><polygon points="30,0 58,15 58,45 30,60 2,45 2,15" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="4" y="28" font-family="monospace" font-size="8" fill="#14b8a6">Docker</text><text x="6" y="40" font-family="monospace" font-size="7" fill="#64748b">Contain</text></g>
+                    </g>
+                    <g transform="translate(268,12)">
+                      <rect x="0" y="0" width="118" height="92" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+                      <rect x="0" y="0" width="118" height="18" rx="8" fill="#1e293b"/>
+                      <rect x="0" y="9" width="118" height="9" fill="#1e293b"/>
+                      <text x="8" y="13" font-family="monospace" font-size="7" fill="#64748b">IntelliJ IDEA</text>
+                      <text x="8" y="32" font-family="monospace" font-size="7" fill="#a855f7">@RestController</text>
+                      <text x="8" y="46" font-family="monospace" font-size="7" fill="#3b82f6">public class</text>
+                      <text x="8" y="60" font-family="monospace" font-size="7" fill="#f97316">  ApiController</text>
+                      <text x="8" y="74" font-family="monospace" font-size="7" fill="#e2e8f0">  @GetMapping</text>
+                      <text x="8" y="86" font-family="monospace" font-size="7" fill="#10b981">  "/api/v1"</text>
+                    </g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">Best Tools &amp; Technologies for</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#fbbf24">Java Full Stack Development</text>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Tools</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-05-20">May 20, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Best Tools and Technologies for Java Full Stack Development</h3>
+                  <p class="blog-text">From IntelliJ IDEA to Docker and Postman — the complete toolkit every Java full stack dev should master.</p>
+                </div>
+
+              </a>
+            </li>
+
+            <!-- BLOG 6 -->
+            <li class="blog-post-item">
+              <a href="blog-6.html">
+
+                <figure class="blog-banner-box">
+                  <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+                    <defs>
+                      <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0a1a0a"/><stop offset="100%" stop-color="#0a0e1a"/>
+                      </linearGradient>
+                      <radialGradient id="rg6" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#f97316" stop-opacity="0.15"/><stop offset="100%" stop-color="transparent"/>
+                      </radialGradient>
+                    </defs>
+                    <rect width="400" height="200" fill="url(#bg6)"/>
+                    <ellipse cx="200" cy="90" rx="100" ry="70" fill="url(#rg6)"/>
+                    <path d="M20,130 Q80,55 145,72 Q210,88 270,35 Q330,0 385,50" stroke="#f97316" stroke-width="2" fill="none" stroke-dasharray="6,3" opacity="0.6"/>
+                    <g transform="translate(14,112)"><circle cx="0" cy="0" r="7" fill="#0f172a" stroke="#f97316" stroke-width="2"/><text x="-12" y="18" font-family="monospace" font-size="7" fill="#64748b">Hello</text><text x="-10" y="28" font-family="monospace" font-size="7" fill="#64748b">World</text></g>
+                    <g transform="translate(145,72)"><circle cx="0" cy="0" r="7" fill="#0f172a" stroke="#10b981" stroke-width="2"/><text x="-16" y="18" font-family="monospace" font-size="7" fill="#64748b">Spring</text><text x="-12" y="28" font-family="monospace" font-size="7" fill="#64748b">Boot</text></g>
+                    <g transform="translate(270,35)"><circle cx="0" cy="0" r="7" fill="#0f172a" stroke="#3b82f6" stroke-width="2"/><text x="-14" y="18" font-family="monospace" font-size="7" fill="#64748b">React</text><text x="-12" y="28" font-family="monospace" font-size="7" fill="#64748b">+APIs</text></g>
+                    <g transform="translate(382,50)"><circle cx="0" cy="0" r="10" fill="#f97316" stroke="#fbbf24" stroke-width="2"/><text x="-4" y="4" font-family="monospace" font-size="10" fill="white">★</text><text x="-18" y="22" font-family="monospace" font-size="7" fill="#fbbf24">Hired!</text></g>
+                    <g transform="translate(40,95)"><rect x="0" y="0" width="85" height="34" rx="6" fill="#0f172a" stroke="#1e3a5f" stroke-width="1"/><text x="8" y="14" font-family="monospace" font-size="8" fill="#fbbf24">First Job ✓</text><text x="8" y="26" font-family="monospace" font-size="7" fill="#10b981">Landed!</text></g>
+                    <g transform="translate(200,80)"><rect x="0" y="0" width="90" height="34" rx="6" fill="#0f172a" stroke="#1e3a5f" stroke-width="1"/><text x="8" y="14" font-family="monospace" font-size="8" fill="#3b82f6">Open Source</text><text x="8" y="26" font-family="monospace" font-size="7" fill="#10b981">Contributed ✓</text></g>
+                    <rect x="0" y="148" width="400" height="52" fill="rgba(0,0,0,0.7)"/>
+                    <text x="14" y="168" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f8fafc">My Journey to Becoming a</text>
+                    <text x="14" y="185" font-family="sans-serif" font-size="12" font-weight="bold" fill="#f97316">Java Full Stack Developer</text>
+                  </svg>
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Journey</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-06-01">Jun 1, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">My Journey to Becoming a Java Full Stack Developer</h3>
+                  <p class="blog-text">From zero to full stack — the real story of how I learned Java, Spring Boot, React and landed my first dev job.</p>
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.2804241820727!2d73.74204497519369!3d18.606452582503852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bb01ba8bad45%3A0x7baa758eb9dd06a2!2sInsignia!5e0!3m2!1sen!2sin!4v1779176184644!5m2!1sen!2sin"
+              width="100%"
+              height="350"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Get In Touch</h3>
+
+          <form
+            action="https://formsubmit.co/yourgmail@gmail.com"
+            method="POST"
+            class="form"
+            data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full Name" required data-form-input>
+              <input type="email" name="email" class="form-input" placeholder="Email Address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Write your message here..." required data-form-input></textarea>
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!--
+    - custom js link
+    - Blog modal JS has been removed — blogs now open as separate pages via anchor tags.
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Tools for Java Full Stack Development — Swapna Borse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:hsl(220,15%,7%);--card:hsl(220,12%,13%);--card2:hsl(220,13%,10%);--border:hsl(220,10%,20%);--border-l:hsl(220,10%,26%);--accent:hsl(38,95%,62%);--accent-dim:hsla(38,95%,62%,0.13);--text:hsl(220,20%,92%);--muted:hsl(220,10%,62%);--dim:hsl(220,8%,42%);--green:hsl(160,70%,50%);--blue:hsl(210,90%,65%);--ff:'DM Sans',sans-serif;--mono:'DM Mono',monospace;--display:'Syne',sans-serif;}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}body{background:var(--bg);font-family:var(--ff);color:var(--text);min-height:100vh;}
+    .topbar{position:sticky;top:0;z-index:100;background:hsla(220,15%,7%,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;gap:16px;}
+    .back-btn{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;font-family:var(--mono);text-decoration:none;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--card2);transition:all .18s;}
+    .back-btn:hover{color:var(--accent);border-color:var(--border-l);}
+    .back-btn svg{width:14px;height:14px;}
+    .topbar-title{color:var(--dim);font-size:12px;font-family:var(--mono);}
+    .hero{width:100%;height:320px;overflow:hidden;}
+    .hero svg{width:100%;height:100%;display:block;}
+    .wrapper{max-width:780px;margin:0 auto;padding:0 24px 80px;}
+    .tag{display:inline-block;font-size:11px;font-family:var(--mono);background:var(--accent-dim);color:var(--accent);border:1px solid hsla(38,95%,62%,.28);padding:4px 14px;border-radius:99px;text-transform:uppercase;letter-spacing:1.2px;margin-top:40px;margin-bottom:16px;}
+    h1.post-title{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;line-height:1.2;letter-spacing:-0.5px;margin-bottom:20px;}
+    .meta{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;font-family:var(--mono);color:var(--dim);border-bottom:1px solid var(--border);padding-bottom:24px;margin-bottom:36px;}
+    .meta .badge{background:hsla(210,90%,60%,.1);color:var(--blue);border:1px solid hsla(210,90%,60%,.25);padding:2px 10px;border-radius:99px;}
+    .content h2{font-family:var(--display);font-size:1.35rem;font-weight:700;color:var(--accent);margin:38px 0 12px;padding-left:14px;border-left:3px solid var(--accent);}
+    .content h3{font-size:1rem;font-weight:600;color:var(--blue);margin:22px 0 8px;}
+    .content p{font-size:15px;line-height:1.85;color:var(--muted);margin-bottom:16px;}
+    .content ul{margin:10px 0 20px;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;}
+    .content li{font-size:14px;color:var(--muted);line-height:1.7;padding-left:20px;position:relative;}
+    .content li::before{content:'▸';position:absolute;left:0;color:var(--accent);font-size:10px;top:5px;}
+    .code-block{background:var(--bg);border:1px solid var(--border-l);border-left:3px solid var(--green);border-radius:8px;padding:18px 20px;margin:18px 0;overflow-x:auto;}
+    .code-block code{font-family:var(--mono);font-size:12px;color:hsl(195,80%,72%);line-height:1.9;white-space:pre;}
+    .tip{background:hsla(160,70%,50%,.06);border:1px solid hsla(160,70%,50%,.2);border-radius:8px;padding:16px 20px;margin:22px 0;}
+    .tip p{color:hsl(160,60%,68%);margin:0;font-size:14px;}
+    .tip strong{color:hsl(160,70%,56%);}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;}
+    .chip{background:var(--card2);border:1px solid var(--border-l);border-radius:8px;padding:6px 13px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .post-footer{margin-top:60px;padding-top:32px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+    .post-footer a{color:var(--accent);font-size:13px;font-family:var(--mono);text-decoration:none;padding:8px 16px;border:1px solid hsla(38,95%,62%,.28);border-radius:8px;background:var(--accent-dim);transition:all .18s;}
+    .post-footer a:hover{background:hsla(38,95%,62%,.22);}
+    @media(max-width:600px){.hero{height:200px;}.wrapper{padding:0 16px 60px;}h1.post-title{font-size:1.4rem;}}
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="back-btn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Back to Portfolio
+  </a>
+  <span class="topbar-title">Blog · Tools</span>
+</div>
+
+<div class="hero">
+  <svg viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="h5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0f1520"/><stop offset="100%" stop-color="#1a1530"/></linearGradient></defs>
+    <rect width="1200" height="320" fill="url(#h5)"/>
+    <g transform="translate(40,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#f97316">IntelliJ IDEA</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Ultimate Edition</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">Best Java IDE</text>
+    </g>
+    <g transform="translate(228,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#e07b54" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#e07b54">Postman</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">API Testing</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">REST Debug</text>
+    </g>
+    <g transform="translate(416,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#3b82f6">Docker</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Containerization</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">Compose Ready</text>
+    </g>
+    <g transform="translate(604,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#10b981">Maven</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Build Tool</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#f97316">Dependency Mgmt</text>
+    </g>
+    <g transform="translate(792,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#fbbf24">Git + GitHub</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Version Control</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">CI/CD Pipelines</text>
+    </g>
+    <g transform="translate(980,60)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#a855f7">JUnit 5</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Unit Testing</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">Mockito Ready</text>
+    </g>
+    <g transform="translate(40,175)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#14b8a6" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#14b8a6">TablePlus</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">DB GUI Client</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">MySQL Ready</text>
+    </g>
+    <g transform="translate(228,175)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#ec4899" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#ec4899">Swagger UI</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">API Docs</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">OpenAPI 3.0</text>
+    </g>
+    <g transform="translate(416,175)">
+      <rect x="0" y="0" width="170" height="90" rx="12" fill="#0f172a" stroke="#0ea5e9" stroke-width="2"/>
+      <text x="16" y="30" font-family="monospace" font-size="14" fill="#0ea5e9">Vercel</text>
+      <text x="16" y="52" font-family="monospace" font-size="11" fill="#64748b">Frontend Deploy</text>
+      <text x="16" y="72" font-family="monospace" font-size="11" fill="#10b981">Zero Config</text>
+    </g>
+  </svg>
+</div>
+
+<div class="wrapper">
+  <span class="tag">Tools · Ecosystem</span>
+  <h1 class="post-title">Best Tools and Technologies for Java Full Stack Development</h1>
+  <div class="meta">
+    <span>May 20, 2024</span>
+    <span>8 min read</span>
+    <span class="badge">Resource Guide</span>
+  </div>
+
+  <div class="content">
+    <p>The right tools make you dramatically more productive. After building multiple full stack Java projects, here are the tools I use daily and why I chose each one.</p>
+
+    <h2>IDE — IntelliJ IDEA Ultimate</h2>
+    <p>No debate here. IntelliJ IDEA is the best Java IDE by a significant margin. The Spring Boot plugin, built-in database tools, HTTP client, and smart code completion are simply unmatched by any alternative.</p>
+    <ul>
+      <li>Spring Boot run configurations with automatic hot reload via DevTools</li>
+      <li>Built-in HTTP client to test REST APIs without leaving the IDE</li>
+      <li>Database tool window to query MySQL/PostgreSQL directly in IntelliJ</li>
+      <li>JPA Buddy plugin for entity generation and database migration</li>
+      <li>Smart refactoring that understands Spring annotations and beans</li>
+    </ul>
+    <div class="tip"><p><strong>Free for students:</strong> Apply for the JetBrains student license with your college email and get IntelliJ IDEA Ultimate completely free. Worth it immediately.</p></div>
+
+    <h2>API Testing — Postman</h2>
+    <p>Essential for testing Spring Boot REST APIs before connecting the frontend. Postman lets you save collections of API requests, set up environments for dev/staging/prod, and write test assertions.</p>
+    <ul>
+      <li>Save request collections organized by feature module</li>
+      <li>Environment variables for switching between localhost and production</li>
+      <li>Automatic test scripts to verify response status and body structure</li>
+      <li>Team workspaces for sharing API collections with teammates</li>
+    </ul>
+
+    <h2>Docker Desktop</h2>
+    <p>Run MySQL, Redis, RabbitMQ, and other services locally without installing them natively. One <code>docker-compose.yml</code> file and your entire dev environment is reproducible on any machine.</p>
+    <div class="code-block"><code>version: '3.8'
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: myapp_db
+    ports:
+      - "3306:3306"
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"</code></div>
+
+    <h2>Database GUI — TablePlus</h2>
+    <p>A clean, fast GUI for MySQL and PostgreSQL. Faster than DBeaver for simple queries, and much cleaner than phpMyAdmin. Great for exploring data while developing.</p>
+
+    <h2>Git + GitHub</h2>
+    <p>Non-negotiable. Every project must be version controlled and publicly visible on GitHub. Recruiters check GitHub profiles as part of screening.</p>
+    <ul>
+      <li>Commit daily — even small commits build a green contribution graph</li>
+      <li>Write meaningful commit messages: <code>feat: add JWT auth filter</code></li>
+      <li>Use feature branches and pull requests, even when working solo</li>
+      <li>Add proper READMEs with screenshots, tech stack, and setup instructions</li>
+    </ul>
+
+    <h2>API Documentation — Swagger / SpringDoc</h2>
+    <p>Auto-generate interactive API documentation from your Spring Boot annotations using SpringDoc OpenAPI 3.0. One dependency and your API is fully documented.</p>
+    <div class="code-block"><code>&lt;dependency&gt;
+    &lt;groupId&gt;org.springdoc&lt;/groupId&gt;
+    &lt;artifactId&gt;springdoc-openapi-starter-webmvc-ui&lt;/artifactId&gt;
+    &lt;version&gt;2.3.0&lt;/version&gt;
+&lt;/dependency&gt;
+// Docs auto-available at: http://localhost:8080/swagger-ui.html</code></div>
+
+    <h2>Complete Tool Stack</h2>
+    <div class="chips">
+      <span class="chip">IntelliJ IDEA</span>
+      <span class="chip">Postman</span>
+      <span class="chip">Docker Desktop</span>
+      <span class="chip">GitHub</span>
+      <span class="chip">Maven</span>
+      <span class="chip">TablePlus</span>
+      <span class="chip">Vercel</span>
+      <span class="chip">Render</span>
+      <span class="chip">JUnit 5</span>
+      <span class="chip">Swagger UI</span>
+      <span class="chip">Railway</span>
+      <span class="chip">Cloudinary</span>
+    </div>
+
+    <div class="tip"><p><strong>Job Hunting Tip:</strong> Most junior Java developers don't write tests. If you add JUnit 5 + Mockito tests to your projects, it immediately separates you from 90% of applicants at the same experience level. Mention it explicitly on your resume.</p></div>
+  </div>
+
+  <div class="post-footer">
+    <a href="blog-4.html">← Previous Post</a>
+    <a href="blog-6.html">Next: My Journey →</a>
+  </div>
+</div>
+
+</body>
+</html>
